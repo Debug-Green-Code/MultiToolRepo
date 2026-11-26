@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Fsociety
+Comment=simple and lightweight cybersecurity multi-tool
+Exec=./Fsociety1.sh
+Icon=/home/arbin/Pictures/f.png
+Path=/home/arbin/Desktop/Desk/Fsociety
+Terminal=true
+StartupNotify=false
